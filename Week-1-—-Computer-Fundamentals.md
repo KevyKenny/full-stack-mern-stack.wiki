@@ -80,6 +80,79 @@ By the end of this week, the you will be able to:
 
 ---
 
+## Basic Git Commands — Start to Finish
+
+### 1. One-time setup (per machine)
+
+| Command | Meaning |
+|---------|---------|
+| `git --version` | Check Git is installed |
+
+### 2. Start a project (local)
+
+| Command | Meaning |
+|---------|---------|
+| `git init` | Turn this folder into a Git repo |
+| `git status` | Show what changed / what’s staged |
+| `git add .` | Stage **all** changes for the next commit |
+| `git add index.html` | Stage **one** file |
+| `git commit -m "Add hello page"` | Save a snapshot with a message |
+| `git log` | Show full commit history |
+| `git log --oneline` | Show short commit history |
+
+### 3. Connect to GitHub (remote)
+
+| Command | Meaning |
+|---------|---------|
+| `git remote add origin https://github.com/USERNAME/REPO.git` | Add GitHub as remote nicknamed **origin** |
+| `git remote -v` | Show remote URLs (fetch/push) |
+| `git remote set-url origin https://github.com/USERNAME/REPO.git` | Change origin’s URL (if wrong) |
+| `git branch -M main` | Rename current branch to **main** |
+| `git push -u origin main` | First push: upload `main` and set upstream |
+| `git push` | Later pushes: upload new local commits |
+
+### 4. Everyday loop (after the first push)
+
+| Command | Meaning |
+|---------|---------|
+| `git status` | See what you changed |
+| `git add .` | Stage changes |
+| `git commit -m "Update about section"` | Save snapshot locally |
+| `git push` | Send commits to GitHub |
+| `git pull` | Download commits from GitHub into local |
+
+### 5. Handy checks & fixes
+
+| Command | Meaning |
+|---------|---------|
+| `git clone https://github.com/USERNAME/REPO.git` | Copy a remote repo onto your machine |
+| `git branch` | List local branches (* = current) |
+| `git restore index.html` | Discard local edits to a file (careful) |
+| `git restore --staged index.html` | Unstage a file (keep the edits) |
+| `git rm --cached secret.env` | Stop tracking a file but keep it on disk |
+
+### Full first-time flow (copy order)
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/USERNAME/REPO.git
+git branch -M main
+git push -u origin main
+```
+
+### After you edit files again
+
+```bash
+git status
+git add .
+git commit -m "Polish README and index"
+git push
+```
+
+---
+
 ### Day 4 — Task 1: VS Code Deep Dive & Project Polish
 
 | Block | Activity |
