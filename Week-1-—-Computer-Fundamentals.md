@@ -90,7 +90,7 @@ By the end of this week, the you will be able to:
 
 ---
 
-**Task 2: Sunday — Review, Quiz & Mini Project Completion**
+**Task 2: Review, Quiz & Mini Project Completion**
 
 | Block | Activity |
 |-------|----------|
