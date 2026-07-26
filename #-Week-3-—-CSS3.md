@@ -485,9 +485,20 @@ Take the Week 2 multi-page HTML site and ship a cohesive visual design.
 | Styled header/nav (Flexbox) | |
 | Styled form + table | |
 | Cards / section spacing (box model) | |
+| Footer | |
 | One Grid layout | |
 | One responsive breakpoint | |
-| GitHub updated | |
+| GitHub updated | Create your own branch,(feature/my-site) push your changes in that new branch |
+
+1. git pull
+2. git checkout -b feature/my-site
+3. Create 2 folders: /home and /my-work
+4. Create two files in each of the folders, (/home) home.html, and styles.css, (my-site) my-site.html and styles.css
+5. Link the files so that I can navigate through the pages on the site.
+6/ git add .
+9/ git commit -m "My first html site with css"
+10. git push
+- git push --set-upstream origin feature/my-site
 
 ---
 
