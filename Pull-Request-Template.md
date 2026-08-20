@@ -4,7 +4,7 @@
 
 Describe what this PR does, why it is needed, and what the user will see when it ships. A reviewer should understand the change without opening the diff.
 
-**Ticket:** -: _([link to task description[](url))_
+**Ticket:** -: _([link to task description](url))_
 
 ---
 
