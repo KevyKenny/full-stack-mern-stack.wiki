@@ -20,7 +20,6 @@ Break down changes by area. Name specific files and components. Use checkboxes s
 
 _Only fill this in if your PR adds or changes `.env` variables. List names and descriptions only — never paste actual values. Delete this entire section if there are no env changes._
 
-> For actual values, contact Mr. Hwande on WhatsApp
 
 ---
 
